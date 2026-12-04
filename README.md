@@ -7,11 +7,11 @@
 
 <p align="center">
   在电脑上查看、搜索、分析和导出你的<strong>微信聊天记录</strong>。<br>
-  所有数据都在本机读取和处理，普通功能全部免费开放。
+  所有数据都在本机读取和处理，全部功能免费。
 </p>
 
 <p align="center">
-  <a href="https://github.com/xunchahaha/alpha-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+  <a href="https://github.com/Alpha-zua/alpha-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
   <a href="https://t.me/alpha_zua"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 频道"></a>
 </p>
 
@@ -20,9 +20,7 @@
 </p>
 
 > [!TIP]
-> **普通功能全部免费**：聊天记录浏览、搜索、导出、聊天分析、年度报告、朋友圈、AI 助手、防撤回、防删除等，不需要激活码。
->
-> **高级功能**（发送消息、公众号文章导出、消息编辑、微信媒体补齐）需要激活码，👉 [购买激活码](https://catfk.com/shop/PIXGYA4H)。
+> **全部功能免费**：聊天记录浏览、搜索、导出、聊天分析、年度报告、朋友圈、AI 助手、防撤回、防删除等，不需要激活码。
 
 > [!NOTE]
 > 本页截图里的人物、头像、聊天内容和统计数字都是演示数据。
@@ -35,11 +33,11 @@
 - [朋友圈](#朋友圈)
 - [AI 助手](#ai-助手)
 - [全部免费功能](#全部免费功能)
-- [高级功能](#高级功能)
 - [下载与安装](#下载与安装)
 - [开发者接口](#开发者接口)
 - [隐私说明](#隐私说明)
 - [社区](#社区)
+- [友情链接](#友情链接)
 
 ## 主要功能
 
@@ -126,7 +124,7 @@
 
 ## 全部免费功能
 
-以下功能全部免费，不需要激活码：
+以下功能全部免费：
 
 | 模块 | 说明 |
 |---|---|
@@ -151,36 +149,13 @@
 | **开发者接口** | 本机 HTTP API、MCP，可选允许局域网访问 |
 | **外观与更新** | 浅色 / 深色 / 跟随系统，应用内检查和安装更新 |
 
-## 高级功能
-
-高级功能需要激活码，目前开放下面这些。
-
-<p align="center">
-  <img src="assets/screenshots/premium.png" alt="高级功能与激活" width="92%">
-</p>
-
-| 高级功能 | 说明 | Windows | macOS | Linux |
-|---|---|:---:|:---:|:---:|
-| **发送消息** | 连接一次微信后，在 Alpha 的聊天输入框直接给好友和群聊发消息，发送成功后写入电脑微信的本地记录；也可通过 HTTP API、MCP、命令行发送。目前支持文字 | ✅ | — | — |
-| **公众号文章导出** | 把公众号的历史文章保存为 Markdown、网页、JSON 或表格，图片保存到本地，可勾选文章、可定时导出 | ✅ | — | — |
-| **消息编辑** | 在聊天里右键一条消息：修改文字、修改时间、编辑消息源码、字段编辑、插入文字记录、删除系统消息，并可随时恢复原消息 | ✅ | 实验性 | — |
-| **微信媒体补齐** | 本机缺少原图、视频、文件或实况照片片段时，用本机的微信登录态从微信 CDN 补齐；图片查看器、聊天、整个会话和聊天导出都有入口 | ✅ | — | — |
-
-### 购买与激活
-
-1. 前往 👉 **[购买激活码](https://catfk.com/shop/PIXGYA4H)**，可以单买「发消息」「公众号导出」「消息编辑」，也可以买「全部高级功能」；时长有 7 天、1 个月、3 个月、1 年。「微信媒体补齐」另有限免 7 天的卡，每人限购 2 次。
-2. 打开 Alpha，进入左侧 **高级功能 → 激活与授权**，粘贴激活码并点击 **激活**。
-3. 激活后，「功能与有效期」里会显示每项功能的到期时间。
-
-> 激活码绑定当前这台电脑。高级功能使用时需要联网验证。
-
 ## 下载与安装
 
-前往 **[Releases](https://github.com/xunchahaha/alpha-releases/releases/latest)** 下载最新版本：
+前往 **[Releases](https://github.com/Alpha-zua/alpha-releases/releases/latest)** 下载最新版本：
 
 | 系统 | 设备 | 安装包 |
 |---|---|---|
-| Windows | Windows 10 / 11，x64 | `Alpha-版本号-x64-Setup.exe` |
+| Windows | Windows 10 / 11，x64 | `Alpha-版本号-x64-Installer.exe` |
 | macOS | Apple 芯片（M 系列） | `Alpha-版本号-arm64.dmg` |
 | Linux | x64 | `Alpha-版本号-x64.deb`、`Alpha-版本号-x64.AppImage` |
 
@@ -195,7 +170,7 @@ Alpha 会在应用内提示新版本，下载后一键安装。
 
 ## 开发者接口
 
-- [本机 HTTP API](docs/api/http-api.md)：用脚本、ChatLab 等工具读取聊天、联系人、朋友圈，订阅新消息，导出会话，发送消息。
+- [本机 HTTP API](docs/api/http-api.md)：用脚本、ChatLab 等工具读取聊天、联系人、朋友圈，订阅新消息，导出会话。
 - [MCP](docs/api/mcp.md)：让 Claude Code、Cursor、Cherry Studio 等 AI 客户端读取 Alpha 数据。
 
 在 **设置 → 接口与集成** 中开启。默认只允许本机访问，并需要访问令牌。
@@ -203,14 +178,17 @@ Alpha 会在应用内提示新版本，下载后一键安装。
 ## 隐私说明
 
 - 聊天记录只在你的电脑上读取和处理，不会上传到我们的服务器。
-- 读取时以只读方式打开微信数据库；只有你主动开启防撤回、防删除或使用消息编辑时，才会写入本机微信数据。
+- 读取时以只读方式打开微信数据库；只有你主动开启防撤回、防删除时，才会写入本机微信数据。
 - 数据库密钥和图片密钥加密保存在本机，可以在设置中查看和复制。
 - 使用 AI 助手时，AI 读取到的聊天内容会发送给**你自己配置的模型服务**。
-- 激活高级功能时，只会和授权服务器交换激活与授权信息。
 - 请只处理你自己的账号和数据。
 
 ## 社区
 
 - [Telegram 频道](https://t.me/alpha_zua)：版本公告与动态
 - [Telegram 群组](https://t.me/+8Fei10jvrno1MThl)：交流使用经验、反馈问题
-- 问题反馈：[Issues](https://github.com/xunchahaha/alpha-releases/issues)
+- 问题反馈：[Issues](https://github.com/Alpha-zua/alpha-releases/issues)
+
+## 友情链接
+
+- [WeQ](https://github.com/weq-devs/WeQ)：导出 QQ 聊天记录
