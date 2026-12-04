@@ -12,15 +12,8 @@
 
 <p align="center">
   <a href="https://github.com/xunchahaha/alpha-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
+  <a href="https://t.me/alpha_zua"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 频道"></a>
 </p>
-
-> [!IMPORTANT]
-> **停更公告**：由于我和 sh 的个人原因，加上实在没有精力继续维护，**0.3.5 不出意外将是 Alpha 的最后一个版本**。之后除了必要的更新（如底层组件延期、安全问题修复），不会再有新版本。
->
-> - 新功能「微信媒体补齐」（从微信 CDN 下载缺失媒体）已在[发卡网](https://catfk.com/shop/PIXGYA4H)上架限免 7 天的卡，每人限购 2 次。
-> - 已付费的用户，我们会提供退款或迁移到另外项目的选择。
->
-> 我们江湖再见，后会有期。
 
 <p align="center">
   <img src="assets/screenshots/chat.png" alt="Alpha 聊天界面" width="92%">
@@ -218,6 +211,6 @@ Alpha 会在应用内提示新版本，下载后一键安装。
 
 ## 社区
 
-- [Telegram 频道](https://t.me/weflow_cc)：版本公告与动态
+- [Telegram 频道](https://t.me/alpha_zua)：版本公告与动态
 - [Telegram 群组](https://t.me/+8Fei10jvrno1MThl)：交流使用经验、反馈问题
 - 问题反馈：[Issues](https://github.com/xunchahaha/alpha-releases/issues)
