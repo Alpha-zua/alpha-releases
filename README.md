@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  需要导出 QQ 聊天记录的话，可以试试 <a href="https://github.com/weq-devs/WeQ">WeQ</a>。
+</p>
+
+<p align="center">
   <a href="https://github.com/Alpha-zua/alpha-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
   <a href="https://t.me/alpha_zua"><img src="https://img.shields.io/badge/Telegram-%E9%A2%91%E9%81%93-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 频道"></a>
 </p>
@@ -37,7 +41,6 @@
 - [开发者接口](#开发者接口)
 - [隐私说明](#隐私说明)
 - [社区](#社区)
-- [友情链接](#友情链接)
 
 ## 主要功能
 
@@ -188,7 +191,3 @@ Alpha 会在应用内提示新版本，下载后一键安装。
 - [Telegram 频道](https://t.me/alpha_zua)：版本公告与动态
 - [Telegram 群组](https://t.me/+8Fei10jvrno1MThl)：交流使用经验、反馈问题
 - 问题反馈：[Issues](https://github.com/Alpha-zua/alpha-releases/issues)
-
-## 友情链接
-
-- [WeQ](https://github.com/weq-devs/WeQ)：导出 QQ 聊天记录
