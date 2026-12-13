@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "sequence": 11,
+  "sequence": 12,
   "product": "alpha",
   "channel": "stable",
-  "latestVersion": "0.4.1",
+  "latestVersion": "0.5.0",
   "minimumSupportedVersion": null,
   "blockedVersions": [],
-  "issuedAt": "2026-12-04T03:16:43Z",
-  "expiresAt": "2027-06-02T03:16:43Z",
-  "title": "Alpha 0.4.1",
-  "message": "Alpha 0.4.1 已发布。",
+  "issuedAt": "2026-12-13T06:24:33Z",
+  "expiresAt": "2027-06-11T06:24:33Z",
+  "title": "Alpha 0.5.0",
+  "message": "Alpha 0.5.0 已发布。",
   "artifacts": {
     "linux-x64": {
-      "url": "https://github.com/Alpha-zua/alpha-releases/releases/download/v0.4.1/Alpha-0.4.1-x64.deb",
-      "sha512": "gB0On5miMRP3DMAfBsLNegh5L-vCiSSrhxq8O9gJXOnYhxyY6G2kIm3hLMgxwE35EaQGEwc0y67GGdhg5MQYRw",
-      "size": 131426104
+      "url": "https://github.com/Alpha-zua/alpha-releases/releases/download/v0.5.0/Alpha-0.5.0-x64.deb",
+      "sha512": "VRhUl1UUqruvR6K6lkj2dUqx48L97xs_FqCBEkjvB1SrgV4tXFLQkTAVMeUVN-jyhpRGsAtDvSbnmFP1iPo0qw",
+      "size": 245679664
     },
     "windows-x64": {
-      "url": "https://github.com/Alpha-zua/alpha-releases/releases/download/v0.4.1/Alpha-0.4.1-x64-Installer.exe",
-      "sha512": "BBtUiZtZf5PkSh8djFz6vKf41Mp6oP1qX7uINXmFTGaS_wo7WeBg5aVU7F4WQmVPCn3uVpFY3DycjBQm8RGjbw",
-      "size": 297441280
+      "url": "https://github.com/Alpha-zua/alpha-releases/releases/download/v0.5.0/Alpha-0.5.0-x64-Installer.exe",
+      "sha512": "k51J6qGBL7DnY1eSYsCH2EmHTfUgHaUUmppreW9n6K_Em8xb3oiHJC0T9YdQL_5hnbr1UrEFDZ4HxHJh7nAS0w",
+      "size": 267278336
     }
   },
   "signature": {
     "alg": "Ed25519",
     "kid": "release-1",
-    "value": "LqHgzWoIuGY9HjXxCjm9W5k3fyW1fxfqY-GUFRTpF9Bd4hArui9ab8ioCR0GGwE7t2pmAAx5OsQ3K5tdqsYvCg"
+    "value": "xli-hJs8z-ZiXblcUmfUYhxIiLcg1q_ytWwXXZyoRCZ672KWSPGtT0rn8d3qGqEMY7q3_AUzXYezf2fIW0oHAQ"
   }
 }
